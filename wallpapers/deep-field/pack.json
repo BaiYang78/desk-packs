@@ -1,0 +1,21 @@
+{
+  "id": "deep-field",
+  "kind": "wallpaper",
+  "name": "深空",
+  "en": "Deep Field",
+  "author": "orbit.lab",
+  "version": "1.2",
+  "desc": "星点与暗云，深色皮肤的天然底",
+  "tags": [
+    "深色",
+    "星空",
+    "4K"
+  ],
+  "file": "wall.svg",
+  "palette": [
+    "#0B1020",
+    "#1A2340",
+    "#6E8BD6"
+  ],
+  "minApp": "0.5.0"
+}

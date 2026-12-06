@@ -1,0 +1,21 @@
+{
+  "id": "rose-pine",
+  "kind": "theme",
+  "name": "玫瑰松",
+  "en": "Rosé Pine",
+  "author": "pine.works",
+  "version": "1.7",
+  "desc": "深紫底 + 灰粉强调，夜里最舒服的一套",
+  "tags": [
+    "深色",
+    "紫色",
+    "柔和"
+  ],
+  "file": "tokens.json",
+  "palette": [
+    "#191724",
+    "#1F1D2E",
+    "#EBBCBA"
+  ],
+  "minApp": "0.5.0"
+}

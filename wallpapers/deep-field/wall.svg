@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3840 2160" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bg" cx="30%" cy="18%" r="90%">
+      <stop offset="0" stop-color="#1A2340"/><stop offset=".6" stop-color="#0B1020"/><stop offset="1" stop-color="#05070E"/>
+    </radialGradient>
+    <radialGradient id="neb" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#6E8BD6" stop-opacity=".28"/><stop offset="1" stop-color="#6E8BD6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="3840" height="2160" fill="url(#bg)"/>
+  <ellipse cx="2500" cy="900" rx="1100" ry="620" fill="url(#neb)"/>
+  <ellipse cx="1100" cy="1500" rx="900" ry="460" fill="url(#neb)" opacity=".7"/>
+  <g fill="#FFFFFF">
+    <circle cx="420" cy="330" r="3.2" opacity=".9"/><circle cx="980" cy="620" r="2.2" opacity=".65"/>
+    <circle cx="1540" cy="280" r="2.8" opacity=".8"/><circle cx="2100" cy="700" r="2" opacity=".55"/>
+    <circle cx="2660" cy="360" r="3.4" opacity=".85"/><circle cx="3180" cy="820" r="2.4" opacity=".7"/>
+    <circle cx="700" cy="1180" r="2.6" opacity=".75"/><circle cx="1320" cy="1420" r="3" opacity=".8"/>
+    <circle cx="1980" cy="1180" r="2.1" opacity=".6"/><circle cx="2480" cy="1520" r="2.9" opacity=".78"/>
+    <circle cx="3060" cy="1320" r="2.3" opacity=".66"/><circle cx="3520" cy="1720" r="3.1" opacity=".82"/>
+    <circle cx="260" cy="1780" r="2.5" opacity=".7"/><circle cx="1700" cy="1900" r="2.2" opacity=".6"/>
+  </g>
+</svg>

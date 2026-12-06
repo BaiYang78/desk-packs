@@ -1,0 +1,21 @@
+{
+  "id": "graphite",
+  "kind": "theme",
+  "name": "石墨",
+  "en": "Graphite",
+  "author": "mono.tools",
+  "version": "1.0",
+  "desc": "纯灰阶，唯一的颜色是选中状态",
+  "tags": [
+    "深色",
+    "无彩",
+    "极简"
+  ],
+  "file": "tokens.json",
+  "palette": [
+    "#1C1C1E",
+    "#2A2A2D",
+    "#C9C9CE"
+  ],
+  "minApp": "0.5.0"
+}

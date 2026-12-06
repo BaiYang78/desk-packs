@@ -1,0 +1,21 @@
+{
+  "id": "paper-grain",
+  "kind": "wallpaper",
+  "name": "纸纹",
+  "en": "Paper Grain",
+  "author": "paper lab",
+  "version": "1.0",
+  "desc": "浅米色纸纹，配浅色主题几乎无缝",
+  "tags": [
+    "浅色",
+    "纹理",
+    "2K"
+  ],
+  "file": "wall.svg",
+  "palette": [
+    "#F3EFE6",
+    "#E4DCCB",
+    "#B9AC94"
+  ],
+  "minApp": "0.5.0"
+}

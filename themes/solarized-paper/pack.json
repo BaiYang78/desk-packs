@@ -1,0 +1,21 @@
+{
+  "id": "solarized-paper",
+  "kind": "theme",
+  "name": "晒纸",
+  "en": "Solarized Paper",
+  "author": "paper lab",
+  "version": "1.4",
+  "desc": "米黄纸感，白天和投屏都稳",
+  "tags": [
+    "浅色",
+    "暖色",
+    "护眼"
+  ],
+  "file": "tokens.json",
+  "palette": [
+    "#FDF6E3",
+    "#EEE8D5",
+    "#268BD2"
+  ],
+  "minApp": "0.5.0"
+}

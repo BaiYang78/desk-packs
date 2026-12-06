@@ -1,9 +1,33 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T15:23:01.618Z",
+  "updated": "2026-12-06T15:23:15.935Z",
   "base": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main",
-  "count": 3,
+  "count": 12,
   "packs": [
+    {
+      "id": "fluent-flat",
+      "kind": "iconpack",
+      "name": "流畅扁平",
+      "en": "Fluent Flat",
+      "author": "fluent.design",
+      "version": "1.3",
+      "desc": "微软风格的双色扁平图标，带轻微层次",
+      "tags": [
+        "双色",
+        "扁平",
+        "微软风"
+      ],
+      "palette": [
+        "#1E2630",
+        "#2A3542",
+        "#5B9BD5"
+      ],
+      "file": "iconpacks/fluent-flat/icons.svg",
+      "bytes": 1543,
+      "sha256": "5173711fd9192ea6ecf1f72180289a763e0d7fb77758523aadf85332a461adc5",
+      "url": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main/iconpacks/fluent-flat/icons.svg",
+      "minApp": "0.5.0"
+    },
     {
       "id": "lucide-line",
       "kind": "iconpack",
@@ -26,6 +50,102 @@
       "bytes": 1606,
       "sha256": "2d6e6e6cd4214d7cf3d65b08d724c4ce4e1114a85940b7238b38f9bac590c882",
       "url": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main/iconpacks/lucide-line/icons.svg",
+      "minApp": "0.5.0"
+    },
+    {
+      "id": "material-symbols",
+      "kind": "iconpack",
+      "name": "材质符号",
+      "en": "Material Symbols",
+      "author": "google",
+      "version": "2.1",
+      "desc": "实心与描边双版本，可调粗细与填充",
+      "tags": [
+        "实心",
+        "描边",
+        "全量"
+      ],
+      "palette": [
+        "#1F2421",
+        "#2B322D",
+        "#8CC9A4"
+      ],
+      "file": "iconpacks/material-symbols/icons.svg",
+      "bytes": 1569,
+      "sha256": "1c7c645d045f795b6f97a3275e7d1f7ed0c71780154e6c07d78945146892bec9",
+      "url": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main/iconpacks/material-symbols/icons.svg",
+      "minApp": "0.5.0"
+    },
+    {
+      "id": "bamboo",
+      "kind": "theme",
+      "name": "竹",
+      "en": "Bamboo",
+      "author": "青苔工作室",
+      "version": "1.1",
+      "desc": "淡绿留白，图标和文字都压得很轻",
+      "tags": [
+        "浅色",
+        "绿色",
+        "清爽"
+      ],
+      "palette": [
+        "#F2F5EC",
+        "#DDE7D0",
+        "#5E8C4A"
+      ],
+      "file": "themes/bamboo/tokens.json",
+      "bytes": 437,
+      "sha256": "0333316f0307fa025b553f06594d85da120186197bd69f57dd363117b8d4c002",
+      "url": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main/themes/bamboo/tokens.json",
+      "minApp": "0.5.0"
+    },
+    {
+      "id": "graphite",
+      "kind": "theme",
+      "name": "石墨",
+      "en": "Graphite",
+      "author": "mono.tools",
+      "version": "1.0",
+      "desc": "纯灰阶，唯一的颜色是选中状态",
+      "tags": [
+        "深色",
+        "无彩",
+        "极简"
+      ],
+      "palette": [
+        "#1C1C1E",
+        "#2A2A2D",
+        "#C9C9CE"
+      ],
+      "file": "themes/graphite/tokens.json",
+      "bytes": 446,
+      "sha256": "c23cbc20701bb249868414674cf2a15bc6a6be27d07e9ee5721d082d1add9cd0",
+      "url": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main/themes/graphite/tokens.json",
+      "minApp": "0.5.0"
+    },
+    {
+      "id": "monokai-flat",
+      "kind": "theme",
+      "name": "莫奈凯",
+      "en": "Monokai Flat",
+      "author": "flat.dev",
+      "version": "3.0",
+      "desc": "编辑器那套暖黑配荧光绿，去掉了所有质感",
+      "tags": [
+        "深色",
+        "暖色",
+        "高对比"
+      ],
+      "palette": [
+        "#272822",
+        "#1E1F1C",
+        "#A6E22E"
+      ],
+      "file": "themes/monokai-flat/tokens.json",
+      "bytes": 446,
+      "sha256": "285597a2e0d9b0c7f2dd74ee48665e6f987ae6c046d54173051754865a5df385",
+      "url": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main/themes/monokai-flat/tokens.json",
       "minApp": "0.5.0"
     },
     {
@@ -53,6 +173,78 @@
       "minApp": "0.5.0"
     },
     {
+      "id": "rose-pine",
+      "kind": "theme",
+      "name": "玫瑰松",
+      "en": "Rosé Pine",
+      "author": "pine.works",
+      "version": "1.7",
+      "desc": "深紫底 + 灰粉强调，夜里最舒服的一套",
+      "tags": [
+        "深色",
+        "紫色",
+        "柔和"
+      ],
+      "palette": [
+        "#191724",
+        "#1F1D2E",
+        "#EBBCBA"
+      ],
+      "file": "themes/rose-pine/tokens.json",
+      "bytes": 446,
+      "sha256": "7313b0d77cafbe44740a65354bd23cf862b5cd21d19be6379be9f75a4d18afbb",
+      "url": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main/themes/rose-pine/tokens.json",
+      "minApp": "0.5.0"
+    },
+    {
+      "id": "solarized-paper",
+      "kind": "theme",
+      "name": "晒纸",
+      "en": "Solarized Paper",
+      "author": "paper lab",
+      "version": "1.4",
+      "desc": "米黄纸感，白天和投屏都稳",
+      "tags": [
+        "浅色",
+        "暖色",
+        "护眼"
+      ],
+      "palette": [
+        "#FDF6E3",
+        "#EEE8D5",
+        "#268BD2"
+      ],
+      "file": "themes/solarized-paper/tokens.json",
+      "bytes": 440,
+      "sha256": "7bc2b6113af988b9dc95b42495f1bedbcec151da8aa5038422f76e1d8dd13f7f",
+      "url": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main/themes/solarized-paper/tokens.json",
+      "minApp": "0.5.0"
+    },
+    {
+      "id": "deep-field",
+      "kind": "wallpaper",
+      "name": "深空",
+      "en": "Deep Field",
+      "author": "orbit.lab",
+      "version": "1.2",
+      "desc": "星点与暗云，深色皮肤的天然底",
+      "tags": [
+        "深色",
+        "星空",
+        "4K"
+      ],
+      "palette": [
+        "#0B1020",
+        "#1A2340",
+        "#6E8BD6"
+      ],
+      "file": "wallpapers/deep-field/wall.svg",
+      "bytes": 1487,
+      "sha256": "253b03d4cef45804f5a9c0e77935e857f407913e917e824af8718d3013d726b6",
+      "url": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main/wallpapers/deep-field/wall.svg",
+      "minApp": "0.5.0"
+    },
+    {
       "id": "misty-ridge",
       "kind": "wallpaper",
       "name": "雾岭",
@@ -74,6 +266,30 @@
       "bytes": 1761,
       "sha256": "46e0ba568ebe0b9ce06f9208d0ccf65e5e3becc2667eb71aa4ff580a7d82db95",
       "url": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main/wallpapers/misty-ridge/wall.svg",
+      "minApp": "0.5.0"
+    },
+    {
+      "id": "paper-grain",
+      "kind": "wallpaper",
+      "name": "纸纹",
+      "en": "Paper Grain",
+      "author": "paper lab",
+      "version": "1.0",
+      "desc": "浅米色纸纹，配浅色主题几乎无缝",
+      "tags": [
+        "浅色",
+        "纹理",
+        "2K"
+      ],
+      "palette": [
+        "#F3EFE6",
+        "#E4DCCB",
+        "#B9AC94"
+      ],
+      "file": "wallpapers/paper-grain/wall.svg",
+      "bytes": 778,
+      "sha256": "60f711a02c6e412e2051ae2b6990afbf201c6b8c1f6034f3def88423a8b36282",
+      "url": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main/wallpapers/paper-grain/wall.svg",
       "minApp": "0.5.0"
     }
   ]

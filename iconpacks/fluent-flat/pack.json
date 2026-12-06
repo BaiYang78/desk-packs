@@ -1,0 +1,21 @@
+{
+  "id": "fluent-flat",
+  "kind": "iconpack",
+  "name": "流畅扁平",
+  "en": "Fluent Flat",
+  "author": "fluent.design",
+  "version": "1.3",
+  "desc": "微软风格的双色扁平图标，带轻微层次",
+  "tags": [
+    "双色",
+    "扁平",
+    "微软风"
+  ],
+  "file": "icons.svg",
+  "palette": [
+    "#1E2630",
+    "#2A3542",
+    "#5B9BD5"
+  ],
+  "minApp": "0.5.0"
+}

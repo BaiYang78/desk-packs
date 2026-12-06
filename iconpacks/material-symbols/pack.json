@@ -1,0 +1,21 @@
+{
+  "id": "material-symbols",
+  "kind": "iconpack",
+  "name": "材质符号",
+  "en": "Material Symbols",
+  "author": "google",
+  "version": "2.1",
+  "desc": "实心与描边双版本，可调粗细与填充",
+  "tags": [
+    "实心",
+    "描边",
+    "全量"
+  ],
+  "file": "icons.svg",
+  "palette": [
+    "#1F2421",
+    "#2B322D",
+    "#8CC9A4"
+  ],
+  "minApp": "0.5.0"
+}

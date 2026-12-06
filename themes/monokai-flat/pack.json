@@ -1,0 +1,21 @@
+{
+  "id": "monokai-flat",
+  "kind": "theme",
+  "name": "莫奈凯",
+  "en": "Monokai Flat",
+  "author": "flat.dev",
+  "version": "3.0",
+  "desc": "编辑器那套暖黑配荧光绿，去掉了所有质感",
+  "tags": [
+    "深色",
+    "暖色",
+    "高对比"
+  ],
+  "file": "tokens.json",
+  "palette": [
+    "#272822",
+    "#1E1F1C",
+    "#A6E22E"
+  ],
+  "minApp": "0.5.0"
+}
