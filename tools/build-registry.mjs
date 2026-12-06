@@ -12,12 +12,29 @@
  */
 import { createHash } from 'node:crypto';
 import { readdir, readFile, stat, writeFile } from 'node:fs/promises';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const BASE = (process.env.PACK_BASE ?? 'https://cdn.jsdelivr.net/gh/OWNER/REPO@main').replace(/\/+$/, '');
+
+/** 优先级：PACK_BASE 环境变量 > packs.config.json 的 base > 占位符 */
+function resolveBase() {
+  const fromEnv = process.env.PACK_BASE?.trim();
+  if (fromEnv) return fromEnv;
+  const cfgPath = path.join(ROOT, 'packs.config.json');
+  if (existsSync(cfgPath)) {
+    try {
+      const cfg = JSON.parse(readFileSync(cfgPath, 'utf8'));
+      if (typeof cfg.base === 'string' && cfg.base.trim()) return cfg.base.trim();
+    } catch {
+      /* 配置坏了就退回占位符 */
+    }
+  }
+  return 'https://cdn.jsdelivr.net/gh/OWNER/REPO@main';
+}
+
+const BASE = resolveBase().replace(/\/+$/, '');
 
 const KINDS = [
   ['theme', 'themes'],

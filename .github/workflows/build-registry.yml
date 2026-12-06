@@ -8,6 +8,7 @@ on:
       - 'iconpacks/**'
       - 'wallpapers/**'
       - 'tools/build-registry.mjs'
+      - 'packs.config.json'
   workflow_dispatch:
 
 permissions:
@@ -23,10 +24,9 @@ jobs:
         with:
           node-version: 20
 
-      # 仓库变量 PACK_BASE 没配就用默认 CDN 前缀拼当前仓库
+      # base 从仓库里的 packs.config.json 读，本地和 CI 生成结果完全一致。
+      # 想临时换地址就设仓库变量 PACK_BASE，它的优先级更高。
       - name: 生成 registry.json
-        env:
-          PACK_BASE: ${{ vars.PACK_BASE || format('https://cdn.jsdelivr.net/gh/{0}@{1}', github.repository, github.ref_name) }}
         run: node tools/build-registry.mjs
 
       - name: 提交变更
