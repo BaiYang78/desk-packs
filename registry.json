@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T15:05:07.537Z",
-  "base": "https://cdn.jsdelivr.net/gh/OWNER/REPO@main",
+  "updated": "2026-12-06T15:14:39.077Z",
+  "base": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main",
   "count": 3,
   "packs": [
     {
@@ -25,7 +25,7 @@
       "file": "iconpacks/lucide-line/icons.svg",
       "bytes": 1606,
       "sha256": "2d6e6e6cd4214d7cf3d65b08d724c4ce4e1114a85940b7238b38f9bac590c882",
-      "url": "https://cdn.jsdelivr.net/gh/OWNER/REPO@main/iconpacks/lucide-line/icons.svg",
+      "url": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main/iconpacks/lucide-line/icons.svg",
       "minApp": "0.5.0"
     },
     {
@@ -49,7 +49,7 @@
       "file": "themes/nord-drift/tokens.json",
       "bytes": 507,
       "sha256": "26fc9a59448d304ecd8b30b268ce32fcadb61ee5cd41e3b9310644173fce7f55",
-      "url": "https://cdn.jsdelivr.net/gh/OWNER/REPO@main/themes/nord-drift/tokens.json",
+      "url": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main/themes/nord-drift/tokens.json",
       "minApp": "0.5.0"
     },
     {
@@ -73,7 +73,7 @@
       "file": "wallpapers/misty-ridge/wall.svg",
       "bytes": 1761,
       "sha256": "46e0ba568ebe0b9ce06f9208d0ccf65e5e3becc2667eb71aa4ff580a7d82db95",
-      "url": "https://cdn.jsdelivr.net/gh/OWNER/REPO@main/wallpapers/misty-ridge/wall.svg",
+      "url": "https://cdn.jsdelivr.net/gh/BaiYang78/desk-packs@main/wallpapers/misty-ridge/wall.svg",
       "minApp": "0.5.0"
     }
   ]
