@@ -1,0 +1,13 @@
+{
+  "id": "misty-ridge",
+  "kind": "wallpaper",
+  "name": "雾岭",
+  "en": "Misty Ridge",
+  "author": "field.photo",
+  "version": "1.0",
+  "desc": "清晨山谷的灰蓝雾，压暗后不抢图标",
+  "tags": ["风景", "冷色", "4K"],
+  "file": "wall.svg",
+  "palette": ["#8FA8B8", "#D6E0E4", "#5C6E74"],
+  "minApp": "0.5.0"
+}

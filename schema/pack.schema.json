@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/pack.schema.json",
+  "title": "主题包元数据",
+  "type": "object",
+  "required": ["id", "kind", "name", "en", "author", "version", "desc", "file"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{1,40}$",
+      "description": "包唯一标识，必须与目录名一致"
+    },
+    "kind": {
+      "enum": ["theme", "iconpack", "wallpaper"],
+      "description": "必须与所在顶层目录一致"
+    },
+    "name": { "type": "string", "maxLength": 20, "description": "中文名，列表主标题" },
+    "en": { "type": "string", "maxLength": 30, "description": "英文名，列表副标题" },
+    "author": { "type": "string", "maxLength": 40 },
+    "version": { "type": "string", "pattern": "^\\d+(\\.\\d+)*$" },
+    "desc": { "type": "string", "maxLength": 80, "description": "一句话说明，列表里最多两行" },
+    "tags": {
+      "type": "array",
+      "maxItems": 6,
+      "items": { "type": "string", "maxLength": 12 }
+    },
+    "file": {
+      "type": "string",
+      "pattern": "^[^/\\\\]+\\.(json|svg|png|webp|jpg|jpeg)$",
+      "description": "本体文件名，必须与 pack.json 同目录，且扩展名受限"
+    },
+    "palette": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+      "description": "缩略图配色：底 / 面 / 强调。没有 thumb 时用它现画"
+    },
+    "minApp": {
+      "type": "string",
+      "description": "最低应用版本，低于此版本不展示"
+    }
+  }
+}

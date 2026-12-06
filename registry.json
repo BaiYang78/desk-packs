@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "updated": "2026-12-06T15:05:07.537Z",
+  "base": "https://cdn.jsdelivr.net/gh/OWNER/REPO@main",
+  "count": 3,
+  "packs": [
+    {
+      "id": "lucide-line",
+      "kind": "iconpack",
+      "name": "露西德线稿",
+      "en": "Lucide Line",
+      "author": "lucide",
+      "version": "0.4.1",
+      "desc": "线性图标 sprite，2px 圆头，覆盖系统与常用软件",
+      "tags": [
+        "线稿",
+        "圆头",
+        "全量"
+      ],
+      "palette": [
+        "#20242B",
+        "#2C313A",
+        "#9BB7D4"
+      ],
+      "file": "iconpacks/lucide-line/icons.svg",
+      "bytes": 1606,
+      "sha256": "2d6e6e6cd4214d7cf3d65b08d724c4ce4e1114a85940b7238b38f9bac590c882",
+      "url": "https://cdn.jsdelivr.net/gh/OWNER/REPO@main/iconpacks/lucide-line/icons.svg",
+      "minApp": "0.5.0"
+    },
+    {
+      "id": "nord-drift",
+      "kind": "theme",
+      "name": "北境漂移",
+      "en": "Nord Drift",
+      "author": "arctic.studio",
+      "version": "2.3",
+      "desc": "北欧灰蓝，低对比、长时间看不累",
+      "tags": [
+        "深色",
+        "冷色",
+        "低对比"
+      ],
+      "palette": [
+        "#2E3440",
+        "#3B4252",
+        "#88C0D0"
+      ],
+      "file": "themes/nord-drift/tokens.json",
+      "bytes": 507,
+      "sha256": "26fc9a59448d304ecd8b30b268ce32fcadb61ee5cd41e3b9310644173fce7f55",
+      "url": "https://cdn.jsdelivr.net/gh/OWNER/REPO@main/themes/nord-drift/tokens.json",
+      "minApp": "0.5.0"
+    },
+    {
+      "id": "misty-ridge",
+      "kind": "wallpaper",
+      "name": "雾岭",
+      "en": "Misty Ridge",
+      "author": "field.photo",
+      "version": "1.0",
+      "desc": "清晨山谷的灰蓝雾，压暗后不抢图标",
+      "tags": [
+        "风景",
+        "冷色",
+        "4K"
+      ],
+      "palette": [
+        "#8FA8B8",
+        "#D6E0E4",
+        "#5C6E74"
+      ],
+      "file": "wallpapers/misty-ridge/wall.svg",
+      "bytes": 1761,
+      "sha256": "46e0ba568ebe0b9ce06f9208d0ccf65e5e3becc2667eb71aa4ff580a7d82db95",
+      "url": "https://cdn.jsdelivr.net/gh/OWNER/REPO@main/wallpapers/misty-ridge/wall.svg",
+      "minApp": "0.5.0"
+    }
+  ]
+}

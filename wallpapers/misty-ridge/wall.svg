@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3840 2160" preserveAspectRatio="xMidYMid slice">
+  <!-- 示例壁纸用 SVG 占位（体积小、无版权问题）。真实壁纸换成 .jpg/.webp 即可，pack.json 的 file 跟着改。 -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9FB6C4"/>
+      <stop offset="52%" stop-color="#D6E0E4"/>
+      <stop offset="100%" stop-color="#8FA8B8"/>
+    </linearGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A9BCC6"/>
+      <stop offset="100%" stop-color="#7E96A2"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7C929E"/>
+      <stop offset="100%" stop-color="#5C6E74"/>
+    </linearGradient>
+    <linearGradient id="near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4E5F66"/>
+      <stop offset="100%" stop-color="#2F3B40"/>
+    </linearGradient>
+  </defs>
+  <rect width="3840" height="2160" fill="url(#sky)"/>
+  <path d="M0 1420 L520 1120 L900 1340 L1340 980 L1780 1300 L2200 1060 L2640 1360 L3100 1120 L3520 1330 L3840 1180 L3840 2160 L0 2160 Z" fill="url(#far)" opacity=".55"/>
+  <path d="M0 1660 L460 1400 L860 1580 L1280 1320 L1720 1600 L2140 1380 L2600 1620 L3060 1400 L3480 1600 L3840 1460 L3840 2160 L0 2160 Z" fill="url(#mid)" opacity=".8"/>
+  <path d="M0 1900 L540 1740 L980 1880 L1440 1700 L1900 1900 L2380 1740 L2860 1920 L3320 1760 L3840 1900 L3840 2160 L0 2160 Z" fill="url(#near)"/>
+  <g opacity=".16" fill="#FFFFFF">
+    <ellipse cx="900" cy="900" rx="620" ry="70"/>
+    <ellipse cx="2500" cy="760" rx="520" ry="54"/>
+    <ellipse cx="3200" cy="1020" rx="460" ry="48"/>
+  </g>
+</svg>

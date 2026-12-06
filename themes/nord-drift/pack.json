@@ -1,0 +1,13 @@
+{
+  "id": "nord-drift",
+  "kind": "theme",
+  "name": "北境漂移",
+  "en": "Nord Drift",
+  "author": "arctic.studio",
+  "version": "2.3",
+  "desc": "北欧灰蓝，低对比、长时间看不累",
+  "tags": ["深色", "冷色", "低对比"],
+  "file": "tokens.json",
+  "palette": ["#2E3440", "#3B4252", "#88C0D0"],
+  "minApp": "0.5.0"
+}

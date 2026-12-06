@@ -1,0 +1,13 @@
+{
+  "id": "lucide-line",
+  "kind": "iconpack",
+  "name": "露西德线稿",
+  "en": "Lucide Line",
+  "author": "lucide",
+  "version": "0.4.1",
+  "desc": "线性图标 sprite，2px 圆头，覆盖系统与常用软件",
+  "tags": ["线稿", "圆头", "全量"],
+  "file": "icons.svg",
+  "palette": ["#20242B", "#2C313A", "#9BB7D4"],
+  "minApp": "0.5.0"
+}
